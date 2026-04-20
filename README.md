@@ -1,2 +1,1 @@
-# hello-world
-This repository is for practicing the GitHub Flow
+I am Aaryn Little and I am a Georgia southern student.
